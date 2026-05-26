@@ -1,0 +1,3 @@
+Spatie/laravel-permission cachea los permisos para mejorar el rendimiento del sistema, evitando consultar la base de datos en cada petición. Esto reduce carga y hace más rápidas las verificaciones de roles y permisos.
+Sin embargo, si no se limpia la caché después de modificar roles o permisos en producción, el sistema puede seguir usando datos antiguos. Esto provoca inconsistencias, como usuarios que ya no deberían tener acceso pero aún pueden realizar acciones, o nuevos permisos que no se aplican de inmediato.
+Por ello es necesario ejecutar la limpieza de caché para mantener la coherencia entre la base de datos y las autorizaciones reales del sistema.
